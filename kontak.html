@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Kontak - Kopi Nusantara</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Kopi Nusantara</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">BERANDA</a></li>
+                    <li><a href="tentang.html">TENTANG KAMI</a></li>
+                    <li><a href="produk.html">PRODUK</a></li>
+                    <li><a href="galeri.html">GALERI</a></li>
+                    <li><a href="kontak.html">KONTAK</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Hubungi Kami</h2>
+            <p>Silahkan isi formulir berikut untuk menghubungi tim Kopi Nusantara: </p>
+
+            <form action="#" method="post">
+                <label for="nama">Nama: </label><br>
+                <input type="text" id="nama" name="nama" placeholder="Muhammad Zaki Musyaffa" required/><br><br>
+
+                <label for="email">Email: </label><br>
+                <input type="email" id="email" name="email" placeholder="musyaffazaki31@gmail.com" required /><br>
+                <small>Format: @gmail.com</small><br><br>
+
+                <label for="kategori">Kategori Pesan: </label><br>
+                <select id="kategori" name="kategori">
+                    <option value="umum">Umum</option>
+                    <option value="produk">Produk</option>
+                    <option value="kerjasama">Kerja Sama</option>
+                </select><br><br>
+
+                <label for="pesan">Pesan: </label><br>
+                <textarea id="pesan" name="pesan" rows="5" cols="30"></textarea><br><br>
+
+                <input type="checkbox" id="langganan" name="langganan" value="ya">
+                <label for="langganan">Saya ingin menerima newsletter</label><br><br>
+
+                <label for="tanggal">Tanggal Pengiriman Pesan: </label>
+                <input type="date" id="tanggal" name="tanggal"><br><br>
+
+                <label for="gender">Jenis Kelamin: </label><br>
+                <input type="radio" id="laki-laki" name="jenis_kelamin" value="LAKI-LAKI">
+                <label for="laki-laki">LAKI-LAKI</label>
+                <input type="radio" id="perempuan" name="jenis_kelamin" value="PEREMPUAN">
+                <label for="perempuan">PEREMPUAN</label><br><br>
+
+                <label for="myfile">Pilih File: </label>
+                <input type="file" id="myfile" name="myfile"><br><br>
+
+                 <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Kopi Nusantara.</p>
+        </footer>
+    </body>
+</html>
