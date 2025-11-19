@@ -122,24 +122,47 @@ img{
     box-shadow: 0 4px 8px rgba(0,0,0,0,0.08);
 }
 
-/*Card container untuk roduk atau galeri*/
+/*Card container untuk produk atau galeri*/
 .card{
+    flex: 1 1 250px;
     background-color: #fff;
+    border: 1px solid #ccc;
     border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0,08);
-    padding: 16px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0,01);
+    overflow: hidden;
+    padding: 10px;
     margin: 20px auto;
-    max-width: 600px;
+    max-width: 300px;
     text-align: center;
 }
 
 .galeri{
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-wrap:wrap;
+    flex-direction: column-reverse;
+    justify-content:space-around;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
     padding: 20px;
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 50px auto;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+    border-bottom:1px solid #ddd;
+}
+
+/* Resonsif untuk layar kecil*/
+@media (max-width: 1024px){
+    .galeri{
+        flex-direction:row;
+        align-items:end;
+        align-content: space-between;
+    }
+
+    .card{
+        max-width: 90%;
+    }
 }
